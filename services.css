@@ -1,0 +1,349 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  min-height: 650px;
+  background-image: url("Moody\ Teal\ Curved\ Architecture.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+a {
+  text-decoration: none;
+}
+header h3 {
+  font-size: clamp(32px, 8vw, 72px);
+  color: white;
+  font-weight: 700;
+  line-height: 1.05;
+  margin-top: 20px;
+  max-width: 700px;
+}
+
+.resident {
+  width: 100%;
+  margin-top: 120px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.boxess {
+  width: 100%;
+  max-width: 1140px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.boxx {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid #e5e5e5;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.boxx img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 560 / 475;
+  object-fit: cover;
+  display: block;
+  border-radius: 22px 160px 0 0;
+}
+
+.boxx .contx {
+  width: 100%;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.boxx h4 {
+  font-size: clamp(23px, 3vw, 30px);
+  color: #033322;
+  margin: 0;
+}
+
+.boxx p {
+  width: 100%;
+  max-width: 650px;
+  line-height: 1.7;
+  color: #435c56;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  margin: 0;
+}
+
+.boxx h5 {
+  font-size: 23px;
+  color: #033322;
+  margin: 15px 0 0;
+}
+
+.resident ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.resident li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+  margin-top: 10px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+
+.resident .fa-check {
+  background: #003332;
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin-top: 3px;
+  font-size: 10px;
+}
+
+.boxx .btn {
+  padding: 15px 25px;
+  min-height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #bcff5f;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: #033322;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+  border-radius: 29px;
+  font-size: 14px;
+  width: fit-content;
+  margin-top: 10px;
+}
+
+.svg {
+  background: #003332;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+}
+
+.card img {
+  filter: brightness(0) saturate(100%) invert(76%) sepia(65%) saturate(650%)
+    hue-rotate(35deg) brightness(105%);
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.process p {
+  max-width: 1000px;
+  font-family: "Poppins", sans-serif;
+  color: #666;
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.card h5 {
+  font-size: 24px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  color: #003332;
+  margin-top: 2px;
+}
+
+.card p {
+  font-size: 16px;
+  color: #555;
+  max-width: 330px;
+  line-height: 1.6;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  width: 100%;
+  min-height: 305px;
+  padding: 40px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 23px;
+  max-width: 370px;
+}
+
+.process span {
+  text-transform: uppercase;
+  color: #004332;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.process h4 {
+  font-size: clamp(24px, 5vw, 47px);
+  color: #004332;
+  line-height: 1.2;
+  max-width: 600px;
+}
+.process {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f6f7f7;
+  margin-top: 110px;
+  padding: 112px 0px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 70px;
+}
+
+.btn {
+  background: #bcff5f;
+  padding: 8px 20px;
+  text-transform: uppercase;
+  color: #003332;
+  letter-spacing: 1.3px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 450;
+  font-size: 11px;
+  border-radius: 29px;
+  margin-top: 40px;
+}
+
+.process {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 100px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.process > p {
+  width: calc(100% - 40px);
+  max-width: 1000px;
+  text-align: center;
+  margin: 10px auto 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  max-width: none;
+  gap: 20px;
+  margin-top: 50px;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 305px;
+  padding: 40px 20px;
+}
+
+.card p {
+  width: 100%;
+  max-width: 330px;
+  text-align: center;
+}
+
+@media screen and (min-width: 761px) {
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 1200px;
+    padding: 0 20px;
+  }
+}
+
+@media screen and (min-width: 790px) {
+  .resident {
+    padding: 0 30px;
+  }
+
+  .boxx {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .boxx img {
+    width: 43%;
+    flex-shrink: 0;
+    aspect-ratio: 560 / 475;
+    height: auto;
+    border-radius: 22px 150px 0 22px;
+  }
+
+  .boxx .contx {
+    flex: 1;
+    padding: 25px 20px;
+  }
+}
+
+@media screen and (min-width: 900px) {
+  .resident {
+    padding: 0 40px;
+    margin-top: 150px;
+  }
+
+  .boxess {
+    gap: 35px;
+  }
+
+  .boxx {
+    align-items: stretch;
+  }
+
+  .boxx img {
+    width: 45%;
+  }
+
+  .boxx .contx {
+    padding: 30px 35px;
+  }
+
+  .btn {
+    font-size: 17px;
+    padding: 12px 30px;
+  }
+}
